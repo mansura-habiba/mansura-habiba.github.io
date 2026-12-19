@@ -30,7 +30,7 @@ outline: false
   </a>
   <a class="card" href="/publications">
     <h3 style="font-family: var(--vp-font-family-display); margin: 0 0 .4rem;">Publications &amp; patents</h3>
-    <p style="margin: 0; color: var(--vp-c-text-2); font-size: .95rem;">Journals, conference papers, twelve filed patents, and selected talks.</p>
+    <p style="margin: 0; color: var(--vp-c-text-2); font-size: .95rem;">Journals, conference papers, twelve filed patents, reviewer certificates, and selected talks.</p>
   </a>
   <a class="card" href="/about">
     <h3 style="font-family: var(--vp-font-family-display); margin: 0 0 .4rem;">About</h3>

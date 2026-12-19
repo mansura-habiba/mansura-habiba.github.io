@@ -48,7 +48,7 @@ Day to day I'm building agentic AI platforms, hybrid-cloud reference architectur
 
 I hold a **Ph.D. in deep learning** (Maynooth University, supervised by Prof. Barak Pearlmutter), with research on neural ordinary differential equations for time-series data. I've published three books — most recently *Emergence of Agentic AI* (Leanpub, 2025) — and have **twelve filed patents** spanning blockchain, quantum, edge computing, sustainability, and generative AI.
 
-I also serve as a reviewer and editorial board member for several IEEE journals.
+I also serve as a reviewer and editorial board member for several IEEE journals. Springer Nature reviewer certificates are collected on the [journal reviewing](/reviewing) page.
 
 ## Full CV
 

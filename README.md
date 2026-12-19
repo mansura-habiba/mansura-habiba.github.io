@@ -20,6 +20,7 @@ GitHub Pages must be set to deploy via Actions (not from a branch):
 | `/blog/`            | `blog/index.md` + `blog/posts/*.md`         | Blog index. Posts auto-listed via a data loader.    |
 | `/book`             | `book.md`                                   | Three published books (data in `BookGrid.vue`).     |
 | `/publications`     | `publications.md`                           | Patents, journals, conferences, talks.              |
+| `/reviewing`        | `reviewing.md`                              | Springer Nature journal reviewer certificates.      |
 | `/cv.html`          | `public/cv.html`                            | Full styled CV — original look preserved.           |
 | `/cv-print.html`    | auto-generated from `public/cv.tex`         | Plain pandoc fallback (text-only).                  |
 
@@ -38,7 +39,8 @@ GitHub Pages must be set to deploy via Actions (not from a branch):
 │           ├── FeatureBook.vue         "Latest books" three-card grid
 │           ├── BookGrid.vue            Three-card book grid
 │           ├── PostList.vue            Blog post list
-│           └── PatentGrid.vue          Patent tile grid
+│           ├── PatentGrid.vue          Patent tile grid
+│           └── ReviewerCertificateGrid.vue  Journal reviewer certificate gallery
 ├── public/                             Static assets — copied as-is to /
 │   ├── cv.html                         The full styled CV
 │   ├── cv.tex                          LaTeX source for the CV
@@ -50,6 +52,7 @@ GitHub Pages must be set to deploy via Actions (not from a branch):
 ├── about.md                            About page
 ├── book.md                             Books page
 ├── publications.md                     Publications page
+├── reviewing.md                        Journal reviewer certificates
 ├── blog/
 │   ├── index.md                        Blog index page
 │   └── posts/                          Blog posts (one .md per post)

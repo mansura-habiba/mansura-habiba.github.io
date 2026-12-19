@@ -195,7 +195,7 @@ Four published titles spanning accountable enterprise knowledge, continuous-time
 
 ## Reviews and editorial roles
 
-In addition to authoring, I serve as a peer reviewer and editorial board member for several IEEE journals and conferences, with a focus on AI security, cloud architecture, and continuous-time modelling. The current list is in the [full CV](/cv.html).
+In addition to authoring, I serve as a peer reviewer and editorial board member for several IEEE journals and conferences, with a focus on AI security, cloud architecture, and continuous-time modelling. Springer Nature reviewer certificates are on the [journal reviewing](/reviewing) page. The current list is in the [full CV](/cv.html).
 
 ## Want updates on new books?
 

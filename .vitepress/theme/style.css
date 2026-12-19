@@ -1649,3 +1649,140 @@ h1, h2, h3, h4, h5 {
   background-color: var(--vp-c-brand-1) !important;
   width: 2px !important;
 }
+
+/* ===================================================================
+ * Journal reviewer certificates
+ * A4 portraits stay large enough that the journal name remains readable.
+ * Two columns on desktop, one column on smaller screens.
+ * =================================================================*/
+.reviewer-cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6rem;
+  margin: 1.6rem 0 2.4rem;
+}
+.reviewer-cert-card {
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.reviewer-cert-preview {
+  display: block;
+  width: 100%;
+  padding: 1.1rem 1.1rem 0;
+  border: 0;
+  background: linear-gradient(180deg, var(--vp-c-bg-soft), var(--vp-c-bg));
+  cursor: zoom-in;
+}
+.reviewer-cert-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6px;
+  box-shadow: 0 16px 36px -18px rgba(0, 0, 0, 0.35);
+  background: #eef7fb;
+}
+.reviewer-cert-body {
+  padding: 1.1rem 1.25rem 1.3rem;
+}
+.reviewer-cert-body h3 {
+  font-family: var(--vp-font-family-display);
+  font-size: 1.15rem;
+  line-height: 1.3;
+  margin: 0 0 0.35rem;
+}
+.reviewer-cert-note {
+  margin: 0 0 0.8rem;
+  color: var(--vp-c-text-2);
+  font-size: 0.92rem;
+}
+.reviewer-cert-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin: 0;
+}
+.reviewer-cert-link {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: none;
+}
+.reviewer-cert-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(12, 22, 24, 0.78);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem;
+}
+.reviewer-cert-lightbox-panel {
+  width: min(760px, 100%);
+  max-height: calc(100vh - 2.4rem);
+  background: var(--vp-c-bg);
+  border-radius: 14px;
+  overflow: auto;
+  box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.45);
+}
+.reviewer-cert-lightbox-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 0.9rem 1.1rem;
+  border-bottom: 1px solid var(--vp-c-divider);
+  position: sticky;
+  top: 0;
+  background: var(--vp-c-bg);
+}
+.reviewer-cert-lightbox-toolbar p {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.reviewer-cert-lightbox-toolbar span {
+  color: var(--vp-c-text-2);
+  font-size: 0.88rem;
+}
+.reviewer-cert-lightbox-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  justify-content: flex-end;
+}
+.reviewer-cert-lightbox-controls button,
+.reviewer-cert-lightbox-controls a {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: none;
+}
+.reviewer-cert-lightbox-panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #eef7fb;
+}
+@media (max-width: 760px) {
+  .reviewer-cert-grid {
+    grid-template-columns: 1fr;
+  }
+  .reviewer-cert-lightbox-toolbar {
+    flex-direction: column;
+  }
+}

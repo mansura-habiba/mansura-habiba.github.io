@@ -11,7 +11,7 @@ outline: false
 
 # Publications &amp; Patents
 
-Peer-reviewed journals, conference papers, twelve filed patents, and selected talks.
+Peer-reviewed journals, conference papers, twelve filed patents, selected talks, and [journal reviewer certificates](/reviewing).
 
 A full and continuously updated list lives on [Google Scholar](https://scholar.google.com/citations?user=oee3rpwAAAAJ). This page mirrors the canonical list in the [CV](/cv.html).
 
@@ -213,6 +213,35 @@ Twelve patents filed at IBM, covering blockchain, neural networks, workload migr
 
 <p style="font-size: .95rem; color: var(--vp-c-text-2);">
   Complete list of publications: <a href="https://scholar.google.com/citations?user=oee3rpwAAAAJ" target="_blank" rel="noopener">Google Scholar →</a>
+</p>
+
+<div class="section-header" id="reviewing">
+  <h2>Journal reviewing</h2>
+  <a class="see-all" href="/reviewing">All certificates →</a>
+</div>
+
+Springer Nature reviewer certificates:
+
+<ol class="pub-list">
+  <li>
+    <strong>The Journal of Supercomputing</strong> · 19 December 2026
+  </li>
+  <li>
+    <strong>Scientific Reports</strong> · 27 July 2026
+  </li>
+  <li>
+    <strong>Journal of Cloud Computing</strong> · 25 May 2026
+  </li>
+  <li>
+    <strong>Cluster Computing</strong> · 03 September 2024
+  </li>
+  <li>
+    <strong>The Journal of Supercomputing</strong> · 05 July 2024
+  </li>
+</ol>
+
+<p>
+  <a href="/reviewing">View the certificates →</a>
 </p>
 
 <div class="section-header" id="talks">

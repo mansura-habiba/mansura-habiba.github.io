@@ -10,6 +10,7 @@ import BookGrid from './components/BookGrid.vue'
 import PostList from './components/PostList.vue'
 import BlogIndex from './components/BlogIndex.vue'
 import PatentGrid from './components/PatentGrid.vue'
+import ReviewerCertificateGrid from './components/ReviewerCertificateGrid.vue'
 import OpenSourceCard from './components/OpenSourceCard.vue'
 import OpenSourceGrid from './components/OpenSourceGrid.vue'
 
@@ -45,6 +46,7 @@ export default {
     app.component('PostList', PostList)
     app.component('BlogIndex', BlogIndex)
     app.component('PatentGrid', PatentGrid)
+    app.component('ReviewerCertificateGrid', ReviewerCertificateGrid)
     app.component('OpenSourceCard', OpenSourceCard)
     app.component('OpenSourceGrid', OpenSourceGrid)
 
